@@ -1,0 +1,22 @@
+STREAMLIT PORTFOLIO SIMULATOR - VENV SETUP
+
+Windows:
+1. Open Command Prompt in this folder.
+2. Run: run.bat
+   This creates .venv and installs requirements.txt automatically on the first run.
+
+Alternatively, to set up only:
+1. Run: "Windows venv setup.bat"
+2. Run: .venv\Scripts\activate
+3. Run: streamlit run app_portafoglio.py
+
+macOS / Linux:
+1. Open a terminal in this folder.
+2. Run: ./setup_venv.sh
+3. Run: . .venv/bin/activate
+4. Run: streamlit run app_portafoglio.py
+
+The .venv folder is intentionally not distributed. It is created locally so the environment matches your Python installation and operating system.
+
+
+.venv\Scripts\python.exe -m streamlit run app_portafoglio.py --server.headless true --server.address 127.0.0.1 --server.port 8501
