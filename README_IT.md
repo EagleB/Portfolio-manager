@@ -48,8 +48,8 @@ previsioni di mercato o consulenza finanziaria.
 ## Licenza
 
 Questo progetto è distribuito con una licenza
-[Attribution-NonCommercial](LICENSE).
+[GNU Affero General Public License v3 (AGPLv3)](https://www.gnu.org/licenses/agpl-3.0.html).
 
-È possibile usare, modificare e distribuire il codice con attribuzione a EagleB,
-ma non è consentito usarlo per scopi commerciali. Qualsiasi uso commerciale
-richiede il consenso scritto dell'autore.
+È possibile usare, modificare e distribuire il codice, anche per scopi commerciali,
+nel rispetto dei termini AGPLv3. Le versioni modificate rese disponibili tramite
+un servizio di rete devono mettere a disposizione anche il relativo codice sorgente.

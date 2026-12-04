@@ -48,8 +48,8 @@ constitute market forecasts or financial advice.
 ## License
 
 This project is distributed under the
-[Attribution-NonCommercial license](LICENSE).
+[GNU Affero General Public License v3 (AGPLv3)](https://www.gnu.org/licenses/agpl-3.0.html).
 
-The code may be used, modified, and distributed with attribution to EagleB,
-but it may not be used for commercial purposes. Any commercial use requires
-written permission from the author.
+You may use, modify, and distribute the code, including for commercial purposes,
+provided that the terms of AGPLv3 are followed. Modified versions made available
+through a network service must also provide their corresponding source code.
